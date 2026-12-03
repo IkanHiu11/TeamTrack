@@ -1,0 +1,51 @@
+# Gradle & Build Outputs
+.gradle/
+**/build/
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.iml
+
+# Local SDK & Signing Credentials
+local.properties
+/local.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+keystore.properties
+signing.properties
+signing-config*
+
+# Firebase Admin SDK & Private Secrets
+*firebase-adminsdk*.json
+*service-account*.json
+*serviceAccount*.json
+.env
+.env.*
+*.secret
+*.token
+
+# Android Studio / IDE User Files
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/deploymentTargetSelector.xml
+/.idea/deviceManager.xml
+/.idea/appInsightsSettings.xml
+/.idea/compiler.xml
+
+# OS & Temporary Files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log

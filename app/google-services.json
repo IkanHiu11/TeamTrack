@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1020228033533",
+    "project_id": "teamtrack-44ef9",
+    "storage_bucket": "teamtrack-44ef9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1020228033533:android:5bed80ccf17f699b771794",
+        "android_client_info": {
+          "package_name": "com.example.teamtrack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDy4fWAanNhW7jtCSsBF2P5vNdApgjfmwg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

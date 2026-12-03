@@ -1,0 +1,95 @@
+<resources>
+    <string name="app_name">TeamTrack</string>
+    <string name="app_tagline">Group Task Manager for University Teams</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_my_tasks">My Tasks</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Auth -->
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">Sign in to coordinate your group assignments</string>
+    <string name="register_title">Create account</string>
+    <string name="register_subtitle">Join your teammates on TeamTrack</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_student_id">Student ID</string>
+    <string name="helper_student_id_digits">Digits only (0–9)</string>
+    <string name="hint_email">University Email</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_demo_login">Login as Demo</string>
+    <string name="label_demo_account_note">Demo Account — For Academic Evaluation Only</string>
+    <string name="btn_register">Register</string>
+    <string name="prompt_no_account">Don\'t have an account? Register</string>
+    <string name="prompt_have_account">Already have an account? Login</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_welcome_default">Welcome back</string>
+    <string name="dashboard_subtitle">Keep your academic projects on track</string>
+    <string name="label_total_projects">Total Projects</string>
+    <string name="label_total_tasks">Total Tasks</string>
+    <string name="label_completed_tasks">Completed</string>
+    <string name="label_pending_tasks">Pending</string>
+    <string name="label_overall_progress">Overall Task Progress</string>
+    <string name="label_your_projects">Your Projects</string>
+    <string name="action_view_all">View All</string>
+    <string name="btn_create_project">Create Project</string>
+    <string name="btn_create_task">Create Task</string>
+    <string name="empty_projects_title">No projects yet</string>
+    <string name="empty_projects_subtitle">Create your first group project to start assigning tasks and tracking deadlines.</string>
+
+    <!-- Projects -->
+    <string name="projects_title">Projects</string>
+    <string name="search_projects_hint">Search projects by name or category</string>
+    <string name="create_project_title">Create Project</string>
+    <string name="edit_project_title">Edit Project</string>
+    <string name="hint_project_name">Project Name</string>
+    <string name="hint_project_description">Project Description</string>
+    <string name="label_project_category">Project Category</string>
+    <string name="checkbox_confirm_create_project">I confirm the project details to create this project</string>
+    <string name="checkbox_confirm_update_project">I confirm the changes to update this project</string>
+    <string name="btn_save_project">Save Project</string>
+    <string name="btn_update_project">Update Project</string>
+    <string name="project_details_title">Project Details</string>
+    <string name="label_team_members">Team Members</string>
+    <string name="label_project_tasks">Project Tasks</string>
+    <string name="btn_add_member">Add Member</string>
+    <string name="btn_add_task">Add Task</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_delete">Delete</string>
+
+    <!-- Tasks -->
+    <string name="my_tasks_title">My Tasks</string>
+    <string name="create_task_title">Create Task</string>
+    <string name="edit_task_title">Edit Task</string>
+    <string name="task_details_title">Task Details</string>
+    <string name="hint_task_title">Task Title</string>
+    <string name="hint_task_description">Task Description</string>
+    <string name="label_select_project">Project</string>
+    <string name="label_assigned_member">Assigned Member</string>
+    <string name="label_priority">Priority</string>
+    <string name="label_status">Status</string>
+    <string name="label_deadline">Deadline</string>
+    <string name="label_progress">Task Progress</string>
+    <string name="checkbox_mark_completed">Mark task as completed</string>
+    <string name="btn_pick_deadline">Select Deadline</string>
+    <string name="btn_save_task">Save Task</string>
+    <string name="btn_update_task">Update Task</string>
+    <string name="btn_update_progress">Update</string>
+    <string name="filter_all">All</string>
+    <string name="filter_todo">To Do</string>
+    <string name="filter_in_progress">In Progress</string>
+    <string name="filter_completed">Completed</string>
+    <string name="empty_tasks_title">No tasks found</string>
+    <string name="empty_tasks_subtitle">Tasks assigned to you or matching your filter will appear here.</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="label_account_info">Account Information</string>
+    <string name="label_edit_profile">Edit Profile</string>
+    <string name="btn_save_profile">Save Changes</string>
+    <string name="btn_logout">Logout</string>
+</resources>
