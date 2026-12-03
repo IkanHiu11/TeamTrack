@@ -138,23 +138,4 @@ If the demo account or sample Firestore data has not yet been created in your Fi
      4. `title`: `"Testing and Documentation"` | `status`: `"To Do"` | `progress`: `0` | `priority`: `"Medium"` | `description`: `"Verify task CRUD workflows, security rules, and academic project report."`
      *(Set `projectId: <PROJECT_ID>`, `assignedTo: <DEMO_UID>`, `deadline`: future Timestamp, and `createdAt`: current Timestamp on each task.)*
 
----
 
-## Screenshots
-
-Add screenshots captured from an Android emulator or physical device to `docs/screenshots/` and link them below:
-
-| Screen | Preview |
-|---|---|
-| Login & Demo Access | *Add screenshot* |
-| Registration (Numeric Student ID) | *Add screenshot* |
-| Dashboard | *Add screenshot* |
-| Project Details & Team Members | *Add screenshot* |
-| My Tasks & Task Progress | *Add screenshot* |
-| Student Profile | *Add screenshot* |
-
----
-
-## Academic Project Disclaimer
-
-TeamTrack was developed as a university academic software engineering project to demonstrate Android development with Java, XML layouts, Material Design 3, Firebase Authentication, and Cloud Firestore. The included demo credentials (`teamtrack.demo@example.com`) are provided solely for academic evaluation in a controlled testing environment and should not be used in production deployments.
